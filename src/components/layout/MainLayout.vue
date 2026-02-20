@@ -21,10 +21,10 @@
 
           <div class="flex items-center space-x-3 border-l pl-6 border-gray-200 dark:border-slate-700">
             <div class="text-right">
-              <p class="text-sm font-bold text-gray-700 dark:text-white">Springfield University</p>
-              <p class="text-xs text-gray-500 dark:text-gray-400">Institution Admin</p>
+              <p class="text-sm font-bold text-gray-700 dark:text-white">HitchPay System</p>
+              <p class="text-xs text-gray-500 dark:text-gray-400 dark:text-brand-purple">Super Administrator</p>
             </div>
-            <div class="h-10 w-10 rounded-full bg-purple-600 text-white flex items-center justify-center font-bold">SU</div>
+            <div class="h-10 w-10 rounded-full bg-purple-600 text-white flex items-center justify-center font-bold">UoL</div>
           </div>
         </div>
       </header>

@@ -4,7 +4,7 @@
     <div class="absolute right-32 bottom-0 w-40 h-40 bg-white opacity-5 rounded-full -mb-20"></div>
 
     <div class="relative z-10">
-      <h1 class="text-3xl font-bold mb-2">Welcome back, Springfield University! 👋</h1>
+      <h1 class="text-3xl font-bold mb-2">Welcome back, University Of Lagos! 👋</h1>
       <p class="text-brand-100 mb-6 text-sm">Here's what's happening with your BNPL program today</p>
       
       <div class="flex items-center space-x-6 text-xs font-medium">
