@@ -11,12 +11,14 @@ export default {
         sans: ['Inter', 'sans-serif'],
       },
       colors: {
-        brand: {
-          50: '#f5f3ff',
-          500: '#8b5cf6',
-          700: '#6d28d9',
-          800: '#5b21b6',
-          900: '#4c1d95',
+         brand: {
+          purple: '#6d28d9',
+          'purple-dark': '#2E1065',
+        },
+        dark: {
+          bg: '#0A0F1C',       // The very dark app background
+          surface: '#141B2D',  // The lighter sidebar/card background
+          border: '#1F2937'    // Subtle borders
         }
       }
     },

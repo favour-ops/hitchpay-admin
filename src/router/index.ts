@@ -9,6 +9,7 @@ const router = createRouter({
       component: MainLayout,
       children: [
         { path: '', name: 'Dashboard', component: () => import('../views/DashboardOverview.vue') },
+        { path: 'institutions', name: 'Institutions', component: () => import('../views/Institutions.vue') }, 
         { path: 'customers', name: 'Customers', component: () => import('../views/Customers.vue') },
         { path: 'transactions', name: 'Transactions', component: () => import('../views/Transactions.vue') },
         { path: 'repayments', name: 'Repayments', component: () => import('../views/Repayments.vue') },
